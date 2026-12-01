@@ -1,7 +1,7 @@
 {
   "id": "formacao-cinema-ia-direcao-v72",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/formacao-cinema-ia-direcao-v72/",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-direcao-v72/",
   "nome": "Direção: pensar como diretor",
   "sub": "Formação Cinema com IA · curso 0",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Curso 1 · Geração",
     "texto": "Imagem e vídeo com IA em out/2026: o storyboard que você termina aqui vira a lista de prompts lá.",
     "link": "Abrir o curso 1",
-    "href": "https://inematds.github.io/formacao-cinema-ia-geracao-v72/"
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/"
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · Formação Cinema com IA, curso 0 de 6 · <a href=\"https://eventos.inema.pro/videos/\">eventos.inema.pro/videos</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · Formação Cinema com IA, curso 0 de 6 · <a href=\"https://eventos.inema.pro/videos/\">eventos.inema.pro/videos</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formação Cinema com IA · curso 0 de 6 · 8 aulas",
@@ -24,7 +24,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver o curso seguinte (Geração)",
-      "href": "https://inematds.github.io/formacao-cinema-ia-geracao-v72/"
+      "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/"
     },
     "capa_alt": "Set de filmagem escuro visto de trás de uma câmera de cinema num carrinho sobre trilhos; ao fundo, um storyboard a lápis na parede.",
     "numeros": [

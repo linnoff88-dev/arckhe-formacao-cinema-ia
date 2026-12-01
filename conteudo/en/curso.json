@@ -1,7 +1,7 @@
 {
   "id": "formacao-cinema-ia-direcao-v72",
   "lang": "en",
-  "url": "https://inematds.github.io/formacao-cinema-ia-direcao-v72/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-direcao-v72/en/",
   "nome": "Direction: think like a director",
   "sub": "Cinema with AI Program · course 0",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Course 1 · Generation",
     "texto": "Image and video with AI in Oct/2026: the storyboard you finish here becomes the prompt list there.",
     "link": "Open course 1",
-    "href": "https://inematds.github.io/formacao-cinema-ia-geracao-v72/en/"
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/en/"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.2 format · Cinema with AI Program, course 0 of 6 · <a href=\"https://eventos.inema.pro/videos/\">eventos.inema.pro/videos</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ · open and free content · INEMA Learning v7.2 format · Cinema with AI Program, course 0 of 6 · <a href=\"https://eventos.inema.pro/videos/\">eventos.inema.pro/videos</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
   "videos": {},
   "inicio": {
     "kicker": "Cinema with AI Program · course 0 of 6 · 8 lessons",
@@ -24,7 +24,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "See the next course (Generation)",
-      "href": "https://inematds.github.io/formacao-cinema-ia-geracao-v72/en/"
+      "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/en/"
     },
     "capa_alt": "Dark film set seen from behind a cinema camera on a dolly track; in the background, a pencil storyboard on the wall.",
     "numeros": [
