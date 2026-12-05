@@ -1,6 +1,6 @@
 # PLANO — Curso 0 · Direção: pensar como diretor antes de gerar
 
-Formação Cinema com IA (curso 0 de 6), INEMA Learning v7.2, PT/EN/ES. Público: criadores, professores e quem faz vídeo para empresa; **sem terminal**. Escrito em 19/10/2026, antes do conteúdo.
+Formação Cinema com IA (curso 0 de 6), ARCKHÉ Learning v7.2, PT/EN/ES. Público: criadores, professores e quem faz vídeo para empresa; **sem terminal**. Escrito em 19/10/2026, antes do conteúdo.
 
 **Como se prova a prática (cursos 0–2):** toda prática gera um arquivo de texto (cartão, escada, lista de movimentos, cartão de look, quadros, ficha, decupagem, storyboard) e quem confere é a **própria página**: seção `conferidor` (motor 7.9.12, `assets/v72-conferidor.js`, regras no JSON). O "pronto quando" cita a resposta literal da página (`OK: …`). Ensaio sem custo = botão "Exemplo que passa" (e "Exemplo com erro" para ver o que a página recusa). Opção para quem tem terminal: `python3 conferir.py <aula> arquivo.txt` (mesmas regras). Nenhuma prática gera vídeo nem gasta crédito: o curso 0 entrega o plano; gerar é do curso 1.
 

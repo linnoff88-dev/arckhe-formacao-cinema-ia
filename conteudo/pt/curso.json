@@ -5,8 +5,8 @@
   "nome": "Direção: pensar como diretor",
   "sub": "Formação Cinema com IA · curso 0",
   "volta": {
-    "t": "Área Vídeos do INEMA",
-    "href": "https://eventos.inema.pro/videos/"
+    "t": "Área Vídeos do ARCKHÉ",
+    "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
     "rot": "Depois deste curso",
@@ -15,7 +15,7 @@
     "link": "Abrir o curso 1",
     "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/"
   },
-  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · Formação Cinema com IA, curso 0 de 6 · <a href=\"https://eventos.inema.pro/videos/\">eventos.inema.pro/videos</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
+  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formação Cinema com IA, curso 0 de 6 · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.arckhé.pro/videos</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">arckhé.club</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formação Cinema com IA · curso 0 de 6 · 8 aulas",
